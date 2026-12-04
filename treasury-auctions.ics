@@ -57,4 +57,52 @@ DESCRIPTION:CUSIP: 912810UY2\nSecurity Term: 29-Year 11-Month\nOffering Am
  : 12:00 PM\nIssue Date: 2026-12-15T00:00:00\nMaturity Date: 2056-11-15T00:
  00:00
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:17-Week Bill Auction
+DTSTART;VALUE=DATE:20261209
+UID:912797XR3-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797XR3\nSecurity Term: 17-Week\nOffering Amount: TBD
+ \nIssue Date: 2026-12-15T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:4-Week Bill Auction
+DTSTART;VALUE=DATE:20261210
+UID:912797WP8-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797WP8\nSecurity Term: 4-Week\nOffering Amount: TBD\
+ nIssue Date: 2026-12-15T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:8-Week Bill Auction
+DTSTART;VALUE=DATE:20261210
+UID:912797WY9-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797WY9\nSecurity Term: 8-Week\nOffering Amount: TBD\
+ nIssue Date: 2026-12-15T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13-Week Bill Auction
+DTSTART;VALUE=DATE:20261214
+UID:912797UD7-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797UD7\nSecurity Term: 13-Week\nOffering Amount: TBD
+ \nIssue Date: 2026-12-17T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:26-Week Bill Auction
+DTSTART;VALUE=DATE:20261214
+UID:912797XM4-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797XM4\nSecurity Term: 26-Week\nOffering Amount: TBD
+ \nIssue Date: 2026-12-17T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:6-Week Bill Auction
+DTSTART;VALUE=DATE:20261215
+UID:912797VU8-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797VU8\nSecurity Term: 6-Week\nOffering Amount: TBD\
+ nIssue Date: 2026-12-17T00:00:00
+END:VEVENT
 END:VCALENDAR
