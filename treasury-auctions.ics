@@ -12,15 +12,6 @@ DESCRIPTION:CUSIP: 912810UY2\nSecurity Term: 29-Year 11-Month\nOffering Am
  00:00
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:17-Week Bill Auction
-DTSTART;VALUE=DATE:20261209
-UID:912797XR3-auction@treasurydirect.gov
-CATEGORIES:Treasury,Auction,Bill
-DESCRIPTION:CUSIP: 912797XR3\nSecurity Term: 17-Week\nOffering Amount: $75
- 000000000\nCompetitive Closing: 11:30 AM\nNon-Competitive Closing: 11:00 A
- M\nIssue Date: 2026-12-15T00:00:00\nMaturity Date: 2027-04-13T00:00:00
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:4-Week Bill Auction
 DTSTART;VALUE=DATE:20261210
 UID:912797WP8-auction@treasurydirect.gov
