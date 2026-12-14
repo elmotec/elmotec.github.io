@@ -3,6 +3,36 @@ VERSION:2.0
 PRODID:-//Treasury Auction Calendar//elmotec.github.io//
 X-WR-CALNAME:U.S. Treasury Auction Results
 BEGIN:VEVENT
+SUMMARY:13-Week Bill Result: High Discount Rate 4.280%
+DTSTART;VALUE=DATE:20261214
+DTSTAMP:20261214T000000Z
+UID:912797UD7-2026-12-14-result@treasurydirect.gov
+CATEGORIES:Treasury,Auction Result,Bill
+DESCRIPTION:CUSIP: 912797UD7\nSecurity Term: 13-Week\nHigh Discount Rate: 4
+ .280%\nCompetitive Closing: 11:30 AM Eastern\nInvestment Rate: 4.387%\nBid
+ -to-Cover Ratio: 2.72\nIssue Date: 2026-12-17T00:00:00\nMaturity Date: 202
+ 7-03-18T00:00:00\nOfficial Results: https://www.treasurydirect.gov/instit/
+ annceresult/press/preanre/2026/R_20261214_1.pdf
+LAST-MODIFIED:20261214T163328Z
+URL:https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R
+ _20261214_1.pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:26-Week Bill Result: High Discount Rate 4.435%
+DTSTART;VALUE=DATE:20261214
+DTSTAMP:20261214T000000Z
+UID:912797XM4-2026-12-14-result@treasurydirect.gov
+CATEGORIES:Treasury,Auction Result,Bill
+DESCRIPTION:CUSIP: 912797XM4\nSecurity Term: 26-Week\nHigh Discount Rate: 4
+ .435%\nCompetitive Closing: 11:30 AM Eastern\nInvestment Rate: 4.600%\nBid
+ -to-Cover Ratio: 2.76\nIssue Date: 2026-12-17T00:00:00\nMaturity Date: 202
+ 7-06-17T00:00:00\nOfficial Results: https://www.treasurydirect.gov/instit/
+ annceresult/press/preanre/2026/R_20261214_2.pdf
+LAST-MODIFIED:20261214T163415Z
+URL:https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R
+ _20261214_2.pdf
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:4-Week Bill Result: High Discount Rate 4.105%
 DTSTART;VALUE=DATE:20261210
 DTSTAMP:20261210T000000Z
