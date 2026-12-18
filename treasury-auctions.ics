@@ -67,4 +67,76 @@ DESCRIPTION:CUSIP: 91282CRR4\nSecurity Term: 4-Year 10-Month\nOffering Amo
   12:00 PM\nIssue Date: 2026-12-31T00:00:00\nMaturity Date: 2031-10-15T00:0
  0:00
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:17-Week Bill Auction
+DTSTART;VALUE=DATE:20261223
+UID:912797XT9-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797XT9\nSecurity Term: 17-Week\nOffering Amount: TBD
+ \nIssue Date: 2026-12-29T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:4-Week Bill Auction
+DTSTART;VALUE=DATE:20261224
+UID:912797WR4-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797WR4\nSecurity Term: 4-Week\nOffering Amount: TBD\
+ nIssue Date: 2026-12-29T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:8-Week Bill Auction
+DTSTART;VALUE=DATE:20261224
+UID:912797XA0-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797XA0\nSecurity Term: 8-Week\nOffering Amount: TBD\
+ nIssue Date: 2026-12-29T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13-Week Bill Auction
+DTSTART;VALUE=DATE:20261228
+UID:912797WM5-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797WM5\nSecurity Term: 13-Week\nOffering Amount: TBD
+ \nIssue Date: 2026-12-31T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2-Year Note Auction
+DTSTART;VALUE=DATE:20261228
+UID:91282CSC6-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Note
+DESCRIPTION:CUSIP: 91282CSC6\nSecurity Term: 2-Year\nOffering Amount: TBD\
+ nIssue Date: 2026-12-31T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:26-Week Bill Auction
+DTSTART;VALUE=DATE:20261228
+UID:912797XP7-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797XP7\nSecurity Term: 26-Week\nOffering Amount: TBD
+ \nIssue Date: 2026-12-31T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:5-Year Note Auction
+DTSTART;VALUE=DATE:20261228
+UID:91282CSD4-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Note
+DESCRIPTION:CUSIP: 91282CSD4\nSecurity Term: 5-Year\nOffering Amount: TBD\
+ nIssue Date: 2026-12-31T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:6-Week Bill Auction
+DTSTART;VALUE=DATE:20261229
+UID:912797WB9-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797WB9\nSecurity Term: 6-Week\nOffering Amount: TBD\
+ nIssue Date: 2026-12-31T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:7-Year Note Auction
+DTSTART;VALUE=DATE:20261229
+UID:91282CSE2-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Note
+DESCRIPTION:CUSIP: 91282CSE2\nSecurity Term: 7-Year\nOffering Amount: TBD\
+ nIssue Date: 2026-12-31T00:00:00
+END:VEVENT
 END:VCALENDAR
