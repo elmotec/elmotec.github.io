@@ -92,49 +92,4 @@ LAST-MODIFIED:20261214T163415Z
 URL:https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R
  _20261214_2.pdf
 END:VEVENT
-BEGIN:VEVENT
-SUMMARY:4-Week Bill Result: High Discount Rate 4.105%
-DTSTART;VALUE=DATE:20261210
-DTSTAMP:20261210T000000Z
-UID:912797WP8-2026-12-10-result@treasurydirect.gov
-CATEGORIES:Treasury,Auction Result,Bill
-DESCRIPTION:CUSIP: 912797WP8\nSecurity Term: 4-Week\nHigh Discount Rate: 4
- .105%\nCompetitive Closing: 11:30 AM Eastern\nInvestment Rate: 4.175%\nBid
- -to-Cover Ratio: 2.92\nIssue Date: 2026-12-15T00:00:00\nMaturity Date: 202
- 7-01-12T00:00:00\nOfficial Results: https://www.treasurydirect.gov/instit/
- annceresult/press/preanre/2026/R_20261210_2.pdf
-LAST-MODIFIED:20261210T163456Z
-URL:https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R
- _20261210_2.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:8-Week Bill Result: High Discount Rate 4.200%
-DTSTART;VALUE=DATE:20261210
-DTSTAMP:20261210T000000Z
-UID:912797WY9-2026-12-10-result@treasurydirect.gov
-CATEGORIES:Treasury,Auction Result,Bill
-DESCRIPTION:CUSIP: 912797WY9\nSecurity Term: 8-Week\nHigh Discount Rate: 4
- .200%\nCompetitive Closing: 11:30 AM Eastern\nInvestment Rate: 4.286%\nBid
- -to-Cover Ratio: 2.53\nIssue Date: 2026-12-15T00:00:00\nMaturity Date: 202
- 7-02-09T00:00:00\nOfficial Results: https://www.treasurydirect.gov/instit/
- annceresult/press/preanre/2026/R_20261210_1.pdf
-LAST-MODIFIED:20261210T163329Z
-URL:https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R
- _20261210_1.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:29-Year 11-Month Bond Result: High Yield 5.300%
-DTSTART;VALUE=DATE:20261210
-DTSTAMP:20261210T000000Z
-UID:912810UY2-2026-12-10-result@treasurydirect.gov
-CATEGORIES:Treasury,Auction Result,Bond
-DESCRIPTION:CUSIP: 912810UY2\nSecurity Term: 29-Year 11-Month\nHigh Yield:
-  5.300%\nCompetitive Closing: 01:00 PM Eastern\nBid-to-Cover Ratio: 2.57\n
- Issue Date: 2026-12-15T00:00:00\nMaturity Date: 2056-11-15T00:00:00\nOffic
- ial Results: https://www.treasurydirect.gov/instit/annceresult/press/prean
- re/2026/R_20261210_3.pdf
-LAST-MODIFIED:20261210T180324Z
-URL:https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R
- _20261210_3.pdf
-END:VEVENT
 END:VCALENDAR
