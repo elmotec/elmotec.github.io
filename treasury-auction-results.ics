@@ -3,6 +3,36 @@ VERSION:2.0
 PRODID:-//Treasury Auction Calendar//elmotec.github.io//
 X-WR-CALNAME:U.S. Treasury Auction Results
 BEGIN:VEVENT
+SUMMARY:4-Week Bill Result: High Discount Rate 4.165%
+DTSTART;VALUE=DATE:20261224
+DTSTAMP:20261224T000000Z
+UID:912797WR4-2026-12-24-result@treasurydirect.gov
+CATEGORIES:Treasury,Auction Result,Bill
+DESCRIPTION:CUSIP: 912797WR4\nSecurity Term: 4-Week\nHigh Discount Rate: 4
+ .165%\nCompetitive Closing: 10:00 AM Eastern\nInvestment Rate: 4.237%\nBid
+ -to-Cover Ratio: 2.89\nIssue Date: 2026-12-29T00:00:00\nMaturity Date: 202
+ 7-01-26T00:00:00\nOfficial Results: https://www.treasurydirect.gov/instit/
+ annceresult/press/preanre/2026/R_20261224_1.pdf
+LAST-MODIFIED:20261224T150323Z
+URL:https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R
+ _20261224_1.pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:8-Week Bill Result: High Discount Rate 4.295%
+DTSTART;VALUE=DATE:20261224
+DTSTAMP:20261224T000000Z
+UID:912797XA0-2026-12-24-result@treasurydirect.gov
+CATEGORIES:Treasury,Auction Result,Bill
+DESCRIPTION:CUSIP: 912797XA0\nSecurity Term: 8-Week\nHigh Discount Rate: 4
+ .295%\nCompetitive Closing: 10:00 AM Eastern\nInvestment Rate: 4.384%\nBid
+ -to-Cover Ratio: 3.07\nIssue Date: 2026-12-29T00:00:00\nMaturity Date: 202
+ 7-02-23T00:00:00\nOfficial Results: https://www.treasurydirect.gov/instit/
+ annceresult/press/preanre/2026/R_20261224_2.pdf
+LAST-MODIFIED:20261224T150411Z
+URL:https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R
+ _20261224_2.pdf
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:4-Year 10-Month TIPS Result: High Yield 2.712%
 DTSTART;VALUE=DATE:20261223
 DTSTAMP:20261223T000000Z
@@ -151,20 +181,5 @@ DESCRIPTION:CUSIP: 912797WZ6\nSecurity Term: 8-Week\nHigh Discount Rate: 4
 LAST-MODIFIED:20261217T163423Z
 URL:https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R
  _20261217_2.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:17-Week Bill Result: High Discount Rate 4.365%
-DTSTART;VALUE=DATE:20261216
-DTSTAMP:20261216T000000Z
-UID:912797XS1-2026-12-16-result@treasurydirect.gov
-CATEGORIES:Treasury,Auction Result,Bill
-DESCRIPTION:CUSIP: 912797XS1\nSecurity Term: 17-Week\nHigh Discount Rate: 4
- .365%\nCompetitive Closing: 11:30 AM Eastern\nInvestment Rate: 4.490%\nBid
- -to-Cover Ratio: 3.14\nIssue Date: 2026-12-22T00:00:00\nMaturity Date: 202
- 7-04-20T00:00:00\nOfficial Results: https://www.treasurydirect.gov/instit/
- annceresult/press/preanre/2026/R_20261216_1.pdf
-LAST-MODIFIED:20261216T163320Z
-URL:https://www.treasurydirect.gov/instit/annceresult/press/preanre/2026/R
- _20261216_1.pdf
 END:VEVENT
 END:VCALENDAR
