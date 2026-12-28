@@ -2,42 +2,6 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Treasury Auction Calendar//elmotec.github.io//
 BEGIN:VEVENT
-SUMMARY:13-Week Bill Auction
-DTSTART;VALUE=DATE:20261228
-UID:912797WM5-auction@treasurydirect.gov
-CATEGORIES:Treasury,Auction,Bill
-DESCRIPTION:CUSIP: 912797WM5\nSecurity Term: 13-Week\nOffering Amount: $95
- 000000000\nCompetitive Closing: 01:00 PM\nNon-Competitive Closing: 12:00 P
- M\nIssue Date: 2026-12-31T00:00:00\nMaturity Date: 2027-04-01T00:00:00
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:2-Year Note Auction
-DTSTART;VALUE=DATE:20261228
-UID:91282CSC6-auction@treasurydirect.gov
-CATEGORIES:Treasury,Auction,Note
-DESCRIPTION:CUSIP: 91282CSC6\nSecurity Term: 2-Year\nOffering Amount: $690
- 00000000\nCompetitive Closing: 11:30 AM\nNon-Competitive Closing: 11:00 AM
- \nIssue Date: 2026-12-31T00:00:00\nMaturity Date: 2028-12-31T00:00:00
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:26-Week Bill Auction
-DTSTART;VALUE=DATE:20261228
-UID:912797XP7-auction@treasurydirect.gov
-CATEGORIES:Treasury,Auction,Bill
-DESCRIPTION:CUSIP: 912797XP7\nSecurity Term: 26-Week\nOffering Amount: $82
- 000000000\nCompetitive Closing: 11:30 AM\nNon-Competitive Closing: 11:00 A
- M\nIssue Date: 2026-12-31T00:00:00\nMaturity Date: 2027-07-01T00:00:00
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:5-Year Note Auction
-DTSTART;VALUE=DATE:20261228
-UID:91282CSD4-auction@treasurydirect.gov
-CATEGORIES:Treasury,Auction,Note
-DESCRIPTION:CUSIP: 91282CSD4\nSecurity Term: 5-Year\nOffering Amount: $700
- 00000000\nCompetitive Closing: 01:00 PM\nNon-Competitive Closing: 12:00 PM
- \nIssue Date: 2026-12-31T00:00:00\nMaturity Date: 2031-12-31T00:00:00
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:6-Week Bill Auction
 DTSTART;VALUE=DATE:20261229
 UID:912797WB9-auction@treasurydirect.gov
