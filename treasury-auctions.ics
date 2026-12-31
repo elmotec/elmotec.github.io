@@ -2,45 +2,102 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//Treasury Auction Calendar//elmotec.github.io//
 BEGIN:VEVENT
-SUMMARY:4-Week Bill Auction
-DTSTART;VALUE=DATE:20261231
-UID:912797WS2-auction@treasurydirect.gov
-CATEGORIES:Treasury,Auction,Bill
-DESCRIPTION:CUSIP: 912797WS2\nSecurity Term: 4-Week\nOffering Amount: $900
- 00000000\nCompetitive Closing: 10:00 AM\nNon-Competitive Closing: 09:30 AM
- \nIssue Date: 2027-01-05T00:00:00\nMaturity Date: 2027-02-02T00:00:00
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:8-Week Bill Auction
-DTSTART;VALUE=DATE:20261231
-UID:912797XB8-auction@treasurydirect.gov
-CATEGORIES:Treasury,Auction,Bill
-DESCRIPTION:CUSIP: 912797XB8\nSecurity Term: 8-Week\nOffering Amount: $950
- 00000000\nCompetitive Closing: 10:00 AM\nNon-Competitive Closing: 09:30 AM
- \nIssue Date: 2027-01-05T00:00:00\nMaturity Date: 2027-03-02T00:00:00
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:13-Week Bill Auction
 DTSTART;VALUE=DATE:20270104
 UID:912797WU7-auction@treasurydirect.gov
 CATEGORIES:Treasury,Auction,Bill
-DESCRIPTION:CUSIP: 912797WU7\nSecurity Term: 13-Week\nOffering Amount: TBD
- \nIssue Date: 2027-01-07T00:00:00
+DESCRIPTION:CUSIP: 912797WU7\nSecurity Term: 13-Week\nOffering Amount: $98
+ 000000000\nCompetitive Closing: 11:30 AM\nNon-Competitive Closing: 11:00 A
+ M\nIssue Date: 2027-01-07T00:00:00\nMaturity Date: 2027-04-08T00:00:00
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:26-Week Bill Auction
 DTSTART;VALUE=DATE:20270104
 UID:912797VQ7-auction@treasurydirect.gov
 CATEGORIES:Treasury,Auction,Bill
-DESCRIPTION:CUSIP: 912797VQ7\nSecurity Term: 26-Week\nOffering Amount: TBD
- \nIssue Date: 2027-01-07T00:00:00
+DESCRIPTION:CUSIP: 912797VQ7\nSecurity Term: 26-Week\nOffering Amount: $85
+ 000000000\nCompetitive Closing: 11:30 AM\nNon-Competitive Closing: 11:00 A
+ M\nIssue Date: 2027-01-07T00:00:00\nMaturity Date: 2027-07-08T00:00:00
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:6-Week Bill Auction
 DTSTART;VALUE=DATE:20270105
 UID:912797TV9-auction@treasurydirect.gov
 CATEGORIES:Treasury,Auction,Bill
-DESCRIPTION:CUSIP: 912797TV9\nSecurity Term: 6-Week\nOffering Amount: TBD\
- nIssue Date: 2027-01-07T00:00:00
+DESCRIPTION:CUSIP: 912797TV9\nSecurity Term: 6-Week\nOffering Amount: $950
+ 00000000\nCompetitive Closing: 11:30 AM\nNon-Competitive Closing: 11:00 AM
+ \nIssue Date: 2027-01-07T00:00:00\nMaturity Date: 2027-02-18T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:17-Week Bill Auction
+DTSTART;VALUE=DATE:20270106
+UID:912797XZ5-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797XZ5\nSecurity Term: 17-Week\nOffering Amount: TBD
+ \nIssue Date: 2027-01-12T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:4-Week Bill Auction
+DTSTART;VALUE=DATE:20270107
+UID:912797WY9-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797WY9\nSecurity Term: 4-Week\nOffering Amount: TBD\
+ nIssue Date: 2027-01-12T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:8-Week Bill Auction
+DTSTART;VALUE=DATE:20270107
+UID:912797XG7-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797XG7\nSecurity Term: 8-Week\nOffering Amount: TBD\
+ nIssue Date: 2027-01-12T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:13-Week Bill Auction
+DTSTART;VALUE=DATE:20270111
+UID:912797UE5-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797UE5\nSecurity Term: 13-Week\nOffering Amount: TBD
+ \nIssue Date: 2027-01-14T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:26-Week Bill Auction
+DTSTART;VALUE=DATE:20270111
+UID:912797XW2-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797XW2\nSecurity Term: 26-Week\nOffering Amount: TBD
+ \nIssue Date: 2027-01-14T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:3-Year Note Auction
+DTSTART;VALUE=DATE:20270111
+UID:91282CSF9-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Note
+DESCRIPTION:CUSIP: 91282CSF9\nSecurity Term: 3-Year\nOffering Amount: TBD\
+ nIssue Date: 2027-01-15T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:6-Week Bill Auction
+DTSTART;VALUE=DATE:20270112
+UID:912797WC7-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bill
+DESCRIPTION:CUSIP: 912797WC7\nSecurity Term: 6-Week\nOffering Amount: TBD\
+ nIssue Date: 2027-01-14T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:9-Year 10-Month Note Auction
+DTSTART;VALUE=DATE:20270112
+UID:91282CRX1-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Note
+DESCRIPTION:CUSIP: 91282CRX1\nSecurity Term: 9-Year 10-Month\nOffering Amo
+ unt: TBD\nIssue Date: 2027-01-15T00:00:00
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:29-Year 10-Month Bond Auction
+DTSTART;VALUE=DATE:20270113
+UID:912810UY2-auction@treasurydirect.gov
+CATEGORIES:Treasury,Auction,Bond
+DESCRIPTION:CUSIP: 912810UY2\nSecurity Term: 29-Year 10-Month\nOffering Am
+ ount: TBD\nIssue Date: 2027-01-15T00:00:00
 END:VEVENT
 END:VCALENDAR
